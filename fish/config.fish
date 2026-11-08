@@ -1,3 +1,6 @@
+if not status --is-interactive
+    exit
+end
 function fish_prompt
     set -l grad_light  a87cb0   # Dusty mauve-purple
     set -l grad_medium c29ac7   # Soft purple
