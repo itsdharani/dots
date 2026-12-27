@@ -53,7 +53,6 @@ c.statusbar.position = "bottom"
 c.statusbar.show = "always"
 c.statusbar.padding = {"top": 2, "bottom": 2, "left": 5, "right": 5}
 c.statusbar.widgets = [
-    "text:猫",
     "keypress",
     "search_match",
     "url",
