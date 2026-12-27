@@ -38,6 +38,10 @@ c.auto_save.session = True
 c.session.default_name = "main"
 c.session.lazy_restore = True
 
+# Make focused sign-in fields accept typing like a conventional browser.
+c.input.insert_mode.auto_enter = True
+c.input.insert_mode.auto_load = True
+
 # Compact, readable chrome. The app's tab bar stays visible, while completion
 # only appears when requested by a command or URL prompt.
 c.tabs.position = "top"
@@ -57,6 +61,7 @@ c.statusbar.widgets = [
     "search_match",
     "url",
     "scroll",
+    "history",
     "tabs",
     "progress",
 ]

@@ -16,12 +16,15 @@ This lists the browser shortcuts configured here and the Vim keys kept from Qute
 ## Navigation and page tools
 
 - `Ctrl` + `L`: focus the address and search prompt
+- `Ctrl` + `,`: open Qutebrowser settings
 - `Ctrl` + `H`: open history
 - `Alt` + `Left`: go back
 - `Alt` + `Right`: go forward
 - `Ctrl` + `R`: reload
 - `Ctrl` + `Shift` + `R`: force reload
 - `Ctrl` + `F`: find text on the page
+
+The status bar shows Qutebrowser's back and forward history indicators when those actions are available. Use `Alt` + `Left` to go back and `Alt` + `Right` to go forward.
 
 ## Zoom
 
@@ -45,3 +48,5 @@ Press comma, then the letter.
 - `n`, `N`: next or previous search match
 - `i`: enter insert mode for page fields
 - `Esc`: return to normal mode
+
+For the settings page, press `:` and enter `set`, then press `Enter`. The settings page is also available at `qute://settings`.

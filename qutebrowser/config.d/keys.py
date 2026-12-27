@@ -8,6 +8,7 @@ _browser_bindings = {
     "<Ctrl-N>": "open -w",
     "<Ctrl-Shift-N>": "open -p",
     "<Ctrl-L>": "cmd-set-text -s :open",
+    "<Ctrl-,>": "set",
     "<Ctrl-H>": "history",
     "<Ctrl-R>": "reload",
     "<Ctrl-Shift-R>": "reload -f",
